@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>IMSC Internal Portal - Crew Logistics</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: #e9ecef; color: #333; padding: 40px; }
+        .dashboard { max-width: 700px; margin: auto; background: #ffffff; border: 2px solid #2c3e50; border-radius: 4px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); overflow: hidden; }
+        .header { background: #1a3a5a; color: #ffffff; padding: 20px; font-size: 20px; font-weight: bold; border-bottom: 4px solid #f39c12; letter-spacing: 1px; }
+        .content { padding: 30px; display: flex; align-items: flex-start; }
+        .photo-container { width: 160px; height: 190px; border: 4px solid #1a3a5a; background: #eee; margin-right: 30px; flex-shrink: 0; overflow: hidden; }
+        .photo-container img { width: 100%; height: 100%; object-fit: cover; }
+        .details { flex-grow: 1; }
+        .data-field { margin-bottom: 12px; border-bottom: 1px solid #eee; padding-bottom: 5px; font-size: 14px; }
+        .label { font-weight: bold; color: #555; text-transform: uppercase; font-size: 11px; display: block; }
+        .value { color: #1a3a5a; font-weight: 600; font-size: 16px; }
+        .status-box { margin-top: 25px; padding: 15px; border: 3px dashed #d9534f; background: #fff5f5; text-align: center; }
+        .status-denied { color: #d9534f; font-weight: bold; font-size: 24px; display: block; margin-bottom: 5px; }
+        .reason { font-size: 13px; color: #333; font-weight: 500; }
+        .agent-highlight { color: #d9534f; font-weight: bold; text-decoration: underline; }
+        .footer { font-size: 11px; color: #777; padding: 15px; background: #f8f9fa; border-top: 1px solid #ddd; text-align: right; }
+    </style>
+</head>
+<body>
+
+<div class="dashboard">
+    <div class="header">I.M.S.C. GLOBAL CREW MANAGEMENT — SECURE TERMINAL</div>
+    <div class="content">
+        <div class="photo-container">
+            <img src="https://i.ibb.co/3ykSrtv/morris-thomas.jpg" alt="Personnel Photo">
+        </div>
+        <div class="details">
+            <div class="data-field">
+                <span class="label">Personnel Name</span>
+                <span class="value">MAJ. GEN. MORRIS THOMAS</span>
+            </div>
+            <div class="data-field">
+                <span class="label">Assignment / Rank</span>
+                <span class="value">SENIOR MARITIME ENGINEER (OFFSHORE)</span>
+            </div>
+            <div class="data-field">
+                <span class="label">Active Project</span>
+                <span class="value">ODINCORE-STRATEGIC-TRANSFER</span>
+            </div>
+            <div class="data-field">
+                <span class="label">Assigned Bonded Agent</span>
+                <span class="value">FATIMA BEZUIDEHOUT (INDO ATLANTIC)</span>
+            </div>
+
+            <div class="status-box">
+                <span class="status-denied">● MANIFEST STATUS: DENIED</span>
+                <span class="reason">Required: Clearance of Retainer Bond (N$145,000.00) via <span class="agent-highlight">Bonded Agent Fatima B.</span></span>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        Confidential Personnel Data. ID: 772-NAM-IMSC. Server Time: 2026-04-25 15:35 UTC
+    </div>
+</div>
+
+</body>
+</html>
